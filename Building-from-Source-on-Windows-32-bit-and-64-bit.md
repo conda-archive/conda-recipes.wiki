@@ -32,7 +32,7 @@ Note: For Python 3, use Visual Studio 2010 instead of 2008. (I have not tested t
 
 Install Windows SDK for Windows 7 and .NET Framework 3.5 SP1 using the install from [http://www.microsoft.com/en-us/download/details.aspx?id=3138](http://www.microsoft.com/en-us/download/details.aspx?id=3138).
 
-### Direct Visual Studio 2008 to use Windows 7 SDK
+### Configure Visual Studio 2008 to use Windows 7 SDK
 
 #### Official Instructions
 
