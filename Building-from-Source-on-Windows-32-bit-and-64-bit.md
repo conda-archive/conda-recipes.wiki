@@ -26,7 +26,7 @@ Note: For Python 3, use Visual Studio 2010 instead of 2008. (I have not tested t
 
 ## Additional Steps for 64-bit Windows
 
-*These instructions are gleaned from a [README tucked away in the vpython-wx project](http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx). I summarize them here in the hope of making them easier to discover and easier to revise.*
+(*)These instructions are gleaned from a [README tucked away in the vpython-wx project](http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx). I summarize them here in the hope of making them easier to discover and easier to revise.*
 
 ### Install Windows 7 SDK
 
