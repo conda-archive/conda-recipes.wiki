@@ -30,7 +30,7 @@ Note: For Python 3, use Visual Studio 2010 instead of 2008. (I have not tested t
 
 ### Install Windows 7 SDK
 
-Install Windows SDK for Windows 7 and .NET Framework 3.5 SP1 using the install from [http://www.microsoft.com/en-us/download/details.aspx?id=3138](http://www.microsoft.com/en-us/download/details.aspx?id=3138). The full package is a 2.5 GB download. Without the documentation or samples, it's a 422 MB download. Expect a long wait.
+Install Windows SDK for Windows 7 and .NET Framework 3.5 SP1 using the installer from [http://www.microsoft.com/en-us/download/details.aspx?id=3138](http://www.microsoft.com/en-us/download/details.aspx?id=3138). The full package is a 2.5 GB download. Without the documentation or samples, it's a 422 MB download. Expect a long wait.
 
 ### Configure Visual Studio 2008 to use Windows 7 SDK
 
