@@ -43,6 +43,10 @@ Follow [these instructions](http://blogs.msdn.com/b/windowssdk/archive/2009/08/0
 
 This will update the Windows 7 SDK build environment and the Visual Studio 2008 IDE build environment to use the Windows 7 SDK headers, libraries and tools.  You can also use this tool to switch it back again.
 
+#### Revisions to Official Instructions
+
+Apparently, the official instructions for Visual Studio 2008 are not fully compatible with Visual Studio 2008 *Express*. A [blog post](http://jenshuebel.wordpress.com/2009/02/12/visual-c-2008-express-edition-and-64-bit-targets/) explains the problems and how to fix them. At the end, a script is provided to execute to the procedure and, according to [the vpython README linked above](https://github.com/BruceSherwood/vpython-wx/blob/master/VCBuild/VCBuild.txt), it works.
+
 #### An Important Fix
 
 Open Visual C++ 2008 (Express Edition). Under Tools > Options > Projects and Solutions > VC++ Directories you can see what resources are invoked for Platform x64. You should see `$(VCInstallDir)bin`, where `$(VCInstallDir)` represents `C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC`.
