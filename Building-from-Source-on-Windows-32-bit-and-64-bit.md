@@ -14,7 +14,7 @@ Downlaod [VirtualBoxVM](https://www.virtualbox.org/), Oracle's software to hosti
 
 We must* use the 2008 release of Visual Studio to compile packages compatible with Python 2.7. We can still obtain the installer officially from Microsoft at [http://go.microsoft.com/?linkid=7729279](http://go.microsoft.com/?linkid=7729279). When prompted to select optional components, you can uncheck the large Microsoft SQL Server package, which generally should not be necessary for our purposes. The installation process is straightforward.
 
-*There are ways to use more modern releases of Visual Studio -- see [this](http://nukeit.org/compile-python-2-7-packages-with-visual-studio-2010-express) and part of [this](https://github.com/BruceSherwood/vpython-wx/blob/master/VCBuild/VCBuild.txt) -- but I'm not interested in that here.
+There are ways to use more modern releases of Visual Studio -- see [this](http://nukeit.org/compile-python-2-7-packages-with-visual-studio-2010-express) and part of [this](https://github.com/BruceSherwood/vpython-wx/blob/master/VCBuild/VCBuild.txt) -- but I'm not interested in that here.
 
 The easiest way to get Python is via [Anaconda](https://store.continuum.io/cshop/anaconda/).
 
@@ -26,7 +26,7 @@ Note: For Python 3, use Visual Studio 2010 instead of 2008. (I have not tested t
 
 ## Additional Steps for 64-bit Windows
 
-(*)These instructions are gleaned from a [README tucked away in the vpython-wx project](http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx). I summarize them here in the hope of making them easier to discover and easier to revise.*
+These instructions are gleaned from a [README tucked away in the vpython-wx project](http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx). I summarize them here in the hope of making them easier to discover and easier to revise.*
 
 ### Install Windows 7 SDK
 
