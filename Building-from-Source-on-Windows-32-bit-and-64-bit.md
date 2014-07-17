@@ -39,13 +39,13 @@ Install Windows SDK for Windows 7 and .NET Framework 3.5 SP1 using the installer
 Follow [these instructions](http://blogs.msdn.com/b/windowssdk/archive/2009/08/07/using-the-win-7-sdk-build-environment-with-vs-2008.aspx) to configure Visual Studio 2008 to use the Windows 7 SDK. The gist is:
 
   * Go to Start > All Programs > Microsoft Windows SDK v7.0 > Visual Studio Registration > Windows SDK Configuration Tool
-  * Set the Windows 7 SDK as the current SDK for MSBuild and VCBuild.
+  * Select Windows 7 SDK (v7.0) the default instead of v6.0.
 
 This will update the Windows 7 SDK build environment and the Visual Studio 2008 IDE build environment to use the Windows 7 SDK headers, libraries and tools.  You can also use this tool to switch it back again.
 
 #### An Important Fix
 
-At Tools > Options > Projects and Solutions > VC++ Directories you can see what resources are invoked for Platform x64. You should see `$(VCInstallDir)bin`, where `$(VCInstallDir)` represents `C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC`.
+Open Visual C++ 2008 (Express Edition). Under Tools > Options > Projects and Solutions > VC++ Directories you can see what resources are invoked for Platform x64. You should see `$(VCInstallDir)bin`, where `$(VCInstallDir)` represents `C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC`.
 
 In this VC folder there is a major error in the file `vcvarsall.bat`. These lines
 
