@@ -8,7 +8,7 @@ Make disk images from installation DVDs for 32-bit and 64-bit Windows 7.
 
     dd if=/dev/disk1 -of=disk_image.iso
 
-Downlaod [VirtualBoxVM](https://www.virtualbox.org/), Oracle's software to hosting virtual machines, and start two virtual machines from the two disk images. Activate their licenses, and then save a snapshot of the fresh installation.
+Download [VirtualBoxVM](https://www.virtualbox.org/), Oracle's software to hosting virtual machines, and start two virtual machines from the two disk images. Activate their licenses, and then save a snapshot of the fresh installation.
 
 ## Install Visual Studio
 
