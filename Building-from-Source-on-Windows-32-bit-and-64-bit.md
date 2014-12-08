@@ -1,6 +1,6 @@
 This is the start of an unofficial guide to building Python packages on Windows. For now, it is one man's experience, in progress. With input from others, I hope it will grow into a more comprehensive guide.
 
-## Optional: Install Windows on a Virutal Machine
+## Optional: Install Windows on a Virtual Machine
 
 By installing Windows on virtual machines, you can work from one computer, switch between 32-bit and 64-bit Windows, and easily roll back to a fresh installation of Windows if needed. This is a good way to operate.
 
