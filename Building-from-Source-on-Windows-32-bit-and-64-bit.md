@@ -16,6 +16,8 @@ We must* use the 2008 release of Visual Studio to compile packages compatible wi
 
 There are ways to use more modern releases of Visual Studio -- see [this](http://nukeit.org/compile-python-2-7-packages-with-visual-studio-2010-express) and part of [this](https://github.com/BruceSherwood/vpython-wx/blob/master/VCBuild/VCBuild.txt) -- but I'm not interested in that here.
 
+Note: if you need to compile Fortran extensions as well, make sure your chosen Fortran compiler supports the "Express" versions of Visual Studio. For example, [the Intel Fortran compilers](https://software.intel.com/en-us/fortran-compilers) only support the "full" versions of Visual Studio 2008, 2010, or 2012 (depending on the version). 
+
 The easiest way to get Python is via [Anaconda](https://store.continuum.io/cshop/anaconda/).
 
 At this stage, on 32-bit Windows, some standard python installations (`python setup.py install`) and conda recipes (`conda build ...`) work as expected. Packages with pure C or Cython extensions should compile successfully.
